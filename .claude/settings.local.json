@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew clean *)",
+      "Bash(./gradlew build *)",
+      "Bash(./gradlew compileDebugJavaWithJavac --no-daemon)",
+      "Bash(adb devices *)",
+      "Bash(./gradlew assembleDebug --no-daemon)",
+      "Bash(adb -s emulator-5554 uninstall com.example.proyecto)",
+      "Bash(adb -s emulator-5554 install \"C:\\\\Users\\\\User\\\\AndroidStudioProjects\\\\Proyecto\\\\app\\\\build\\\\outputs\\\\apk\\\\debug\\\\app-debug.apk\")",
+      "Bash(adb -s emulator-5554 shell am start -n com.example.proyecto/.ui.activities.SplashActivity)",
+      "Bash(adb -s emulator-5554 install -r \"C:\\\\Users\\\\User\\\\AndroidStudioProjects\\\\Proyecto\\\\app\\\\build\\\\outputs\\\\apk\\\\debug\\\\app-debug.apk\")",
+      "Bash(adb -s emulator-5554 install \"C:/Users/User/AndroidStudioProjects/Proyecto/app/build/outputs/apk/debug/app-debug.apk\")",
+      "Bash(grep -v \"//.*\")",
+      "Bash(grep -v \"//\")",
+      "Bash(adb -s emulator-5554 logcat -c)",
+      "Bash(adb -s emulator-5554 logcat -d)",
+      "Bash(grep -v \"^$\")",
+      "Bash(adb -s emulator-5554 logcat -d -t 50)",
+      "Bash(npm list *)",
+      "Bash(node gen_eduplatform.js)",
+      "Bash(npm install *)",
+      "Bash(ls -lh \"C:\\\\Users\\\\User\\\\Desktop\\\\EduPlatform_Documento_Proyecto.docx\")"
+    ]
+  }
+}

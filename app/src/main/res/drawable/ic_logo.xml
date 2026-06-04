@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Fondo circular degradado -->
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M100,10 A90,90 0 1,1 99.99,10 Z"/>
+
+    <!-- Libro abierto -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55,80 L100,70 L145,80 L145,130 L100,120 L55,130 Z"
+        android:strokeColor="#00BFA5"
+        android:strokeWidth="2"/>
+    <path
+        android:fillColor="#E8EAF6"
+        android:pathData="M100,70 L100,120 L55,130 L55,80 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,70 L100,120 L145,130 L145,80 Z"/>
+
+    <!-- Líneas del libro -->
+    <path android:fillColor="#00BFA5" android:pathData="M108,85 L138,90 L138,93 L108,88 Z"/>
+    <path android:fillColor="#00BFA5" android:pathData="M108,96 L138,101 L138,104 L108,99 Z"/>
+    <path android:fillColor="#00BFA5" android:pathData="M108,107 L138,112 L138,115 L108,110 Z"/>
+    <path android:fillColor="#C5CAE9" android:pathData="M62,85 L92,90 L92,93 L62,88 Z"/>
+    <path android:fillColor="#C5CAE9" android:pathData="M62,96 L92,101 L92,104 L62,99 Z"/>
+    <path android:fillColor="#C5CAE9" android:pathData="M62,107 L92,112 L92,115 L62,110 Z"/>
+
+    <!-- Birrete de graduación -->
+    <path
+        android:fillColor="#00BFA5"
+        android:pathData="M100,45 L140,62 L100,72 L60,62 Z"/>
+    <path
+        android:fillColor="#008E76"
+        android:pathData="M100,72 L100,90 L112,82 L112,70 Z"/>
+    <path
+        android:fillColor="#00BFA5"
+        android:pathData="M137,63 L140,75 L134,75 Z"/>
+
+    <!-- Texto EduPlatform -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M55,150 L65,150 L65,153 L55,153 Z"/>
+
+</vector>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<lint>
+    <!-- Warnings que no queremos que detengan el build -->
+    <issue id="GestureBackNavigation" severity="ignore" />
+    <issue id="MissingPermission" severity="warning" />
+    <issue id="UnusedAttribute" severity="ignore" />
+    <issue id="MissingQuantityPlural" severity="ignore" />
+    <issue id="ExtraTranslation" severity="ignore" />
+</lint>

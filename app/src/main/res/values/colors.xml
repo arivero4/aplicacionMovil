@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Palette - Professional Navy/Blue -->
+    <color name="primary_color">#1A237E</color>
+    <color name="primary_light">#534BAE</color>
+    <color name="primary_dark">#000051</color>
+
+    <!-- Secondary Palette - Modern Teal/Green -->
+    <color name="secondary_color">#00BFA5</color>
+    <color name="secondary_light">#5DF2D6</color>
+    <color name="secondary_dark">#008E76</color>
+
+    <!-- Neutral Colors -->
+    <color name="background_light">#F5F5F7</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+
+    <!-- Status Colors -->
+    <color name="error_red">#D32F2F</color>
+    <color name="success_green">#388E3C</color>
+    <color name="warning_orange">#FBC02D</color>
+
+    <!-- Original Android Colors (Fallback) -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>
