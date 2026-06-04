@@ -20,7 +20,14 @@
       "Bash(npm list *)",
       "Bash(node gen_eduplatform.js)",
       "Bash(npm install *)",
-      "Bash(ls -lh \"C:\\\\Users\\\\User\\\\Desktop\\\\EduPlatform_Documento_Proyecto.docx\")"
+      "Bash(ls -lh \"C:\\\\Users\\\\User\\\\Desktop\\\\EduPlatform_Documento_Proyecto.docx\")",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(python -c ' *)",
+      "Bash(python -X utf8 \"C:\\\\Users\\\\User\\\\Desktop\\\\mockups_eduplatform\\\\generate_mockups.py\")",
+      "PowerShell(adb -s emulator-5554 install -r \"C:\\\\Users\\\\User\\\\AndroidStudioProjects\\\\Proyecto\\\\app\\\\build\\\\outputs\\\\apk\\\\debug\\\\app-debug.apk\")",
+      "PowerShell(adb -s emulator-5554 shell am start -n \"com.example.proyecto/.ui.activities.SplashActivity\")",
+      "Bash(adb -s emulator-5554 shell getprop ro.build.version.release)",
+      "Bash(adb -s ZT322HPL3M install -r \"C:\\\\Users\\\\User\\\\AndroidStudioProjects\\\\Proyecto\\\\app\\\\build\\\\outputs\\\\apk\\\\debug\\\\app-debug.apk\")"
     ]
   }
 }

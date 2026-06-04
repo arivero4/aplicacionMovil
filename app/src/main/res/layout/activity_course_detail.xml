@@ -70,6 +70,7 @@
                 app:cornerRadius="12dp" />
 
             <com.google.android.material.card.MaterialCardView
+        app:cardBackgroundColor="@color/surface_white"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="24dp"
@@ -124,6 +125,7 @@
                 android:layout_marginBottom="20dp">
 
                 <com.google.android.material.card.MaterialCardView
+        app:cardBackgroundColor="@color/surface_white"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
@@ -143,6 +145,7 @@
                 </com.google.android.material.card.MaterialCardView>
 
                 <com.google.android.material.card.MaterialCardView
+        app:cardBackgroundColor="@color/surface_white"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
@@ -162,6 +165,7 @@
                 </com.google.android.material.card.MaterialCardView>
 
                 <com.google.android.material.card.MaterialCardView
+        app:cardBackgroundColor="@color/surface_white"
                     android:layout_width="0dp"
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
